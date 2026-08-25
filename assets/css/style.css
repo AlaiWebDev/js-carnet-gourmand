@@ -1,0 +1,219 @@
+:root {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 400;
+    user-select: none;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+header, main, footer {
+    max-width: 900px;
+    margin: auto;
+    background-color: #f6f7fb;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 5px;
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+header a {
+    display: flex;
+    align-items: center;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    text-decoration: none;
+    background-color: white;
+}
+
+header a span {
+    display: block;
+    margin: auto;
+}
+
+header small {
+    grid-column: 2/3;
+    font-weight: 600;
+    opacity: .3;
+}
+
+main {
+    padding: 15px 1.1rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+main>article, main>section {
+    padding: 15px 0;
+}
+
+main>article>span {
+    font-weight: 600;
+    opacity: .3;
+}
+
+main>article {
+    padding: 1rem;
+    background-color: #ffffff;
+    border : 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+main>article h2 {
+    padding: 1rem 0;
+    font-size: 2rem;
+}
+
+main article>span>span:nth-of-type(1) {
+    display: none;
+}
+
+main article>span>span {
+    font-weight: 600;
+}
+
+main>article section {
+    margin-top: .5rem;
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #fafafa;
+}
+
+main>article section h3 {
+    margin: 15px 0;
+    font-size: 1.5rem;
+}
+
+main>section {
+    margin: 15px 0;
+    padding: 1rem;
+    border : 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+main>section h2 {
+    font-size: 1.5rem;
+}
+
+ol, ul {
+    list-style-position: inside;
+}
+
+form {
+    margin-bottom: 1rem;
+}
+
+form label {
+    display: block;
+    padding: .5rem 0;
+    font-weight: bold;
+}
+
+form span:nth-of-type(1) {
+    display: block;
+    padding: .5rem 0;
+    font-weight: 600;
+    opacity: .3;
+}
+
+form span:nth-of-type(2) {
+    display: block;
+    padding: .5rem 0;
+    font-weight: 600;
+    opacity: .3;
+}
+
+form span:nth-of-type(3) {
+    display: none;
+    padding : 10px 14px;
+    border: none;
+    border-radius : 12px;
+    color: #dc2626;
+    background-color: #fee2e2;
+}
+
+article p {
+    margin: 1rem 0;
+    
+}
+
+article button {
+    border: none;
+    color: #dc2626;
+    font-weight: bold;
+    background-color: #ffffff;
+}
+
+article button:hover, input[type="submit"] {
+    cursor:pointer;
+}
+
+form input[type="submit"] {
+    width: 100%;
+    margin-bottom: .5rem;
+    padding : 10px 14px;
+    border: none;
+    border-radius : 12px;
+    color: #ffffff;
+    background-color: #2563eb;
+}
+
+textarea {
+    width: 100%;
+}
+
+input[type="text"], textarea {
+    padding : 10px 12px;
+    border-radius : 12px
+}
+
+main>section>section h2 {
+    margin-bottom: 1rem;
+}
+
+main>section>section article {
+    margin: 12px 0;
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+footer small {
+    display: block;
+    padding-top: 2.5rem;
+    padding-bottom: .5rem;
+    text-align: center;
+    opacity: .5;
+}
+
+@media (min-width: 901px) { 
+    main {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    main>article {
+        width: 60%;
+    }
+    main>section {
+        width: 38%;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+ }
